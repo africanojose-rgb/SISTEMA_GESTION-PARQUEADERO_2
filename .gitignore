@@ -1,0 +1,11 @@
+.aider*
+
+# Base de datos local (sqlite)
+parqueadero.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
